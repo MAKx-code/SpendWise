@@ -1,0 +1,22 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# SQLite database
+*.db
+*.sqlite3
+
+# Generated CSV exports
+expenses_export.csv
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
